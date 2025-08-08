@@ -1,0 +1,29 @@
+.black{
+    background-color: black;
+    width: 300px;
+    height: 100px;
+    text-align: center;
+    
+}
+.aqua{
+    color: aqua;
+}
+.green{
+    color: green;
+}
+.yellow{
+    color: yellow;
+}
+.violete{
+    color: blueviolet;
+}
+.red{
+    color: red;
+}
+.white{
+    color: aliceblue;
+}
+.line{
+    border-color: greenyellow;
+    width: 25px;
+}
